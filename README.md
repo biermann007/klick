@@ -21,7 +21,7 @@ Voraussetzungen: Node.js, Ollama und mindestens ein installiertes Ollama-Modell.
 
 ```bash
 npm install
-ollama pull llama3.2:3b
+ollama pull qwen3.5:9b
 npm run dev
 ```
 

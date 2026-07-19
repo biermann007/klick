@@ -4,7 +4,7 @@ import { klickPersonality } from "../../../lib/klick-personality";
 type Message = { role: "user" | "assistant"; content: string };
 
 const ollamaUrl = process.env.OLLAMA_BASE_URL ?? "http://127.0.0.1:11434";
-const defaultModel = process.env.OLLAMA_MODEL ?? "llama3.2:3b";
+const defaultModel = process.env.OLLAMA_MODEL ?? "qwen3.5:9b";
 
 export async function POST(request: Request) {
   try {
@@ -19,6 +19,11 @@ export async function POST(request: Request) {
       body: JSON.stringify({
         model: body.model || defaultModel,
         stream: false,
+        think: false,
+        options: {
+          temperature: 0.8,
+          num_predict: 512,
+        },
         messages: [{ role: "system", content: klickPersonality }, ...body.messages],
       }),
     });
