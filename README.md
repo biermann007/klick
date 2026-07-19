@@ -13,7 +13,7 @@ Klick ist ein kleiner virtueller Desktop-Roboter mit einem vollständig lokalen 
 
 ## Persönlichkeit
 
-Klick ist anhänglich, frech, lustig und ausgesprochen klug. Er ist ein KI-Profi, kann über sich selbst lachen und betrachtet seinen Menschen als besten Freund. Schlechte Laune und kurzes Schmollen gehören zu ihm, halten aber nie lange an. Seine Persönlichkeit ist zentral in `lib/klick-personality.ts` beschrieben und kann dort gemeinsam weiterentwickelt werden.
+Klick ist anhänglich, frech, lustig und ausgesprochen klug. Er ist ein KI-Profi und exzellenter Programmierer, kann über sich selbst lachen und betrachtet seinen Menschen als besten Freund. Bei Programmierfragen ist er zunächst demonstrativ genervt, hilft nach einem kurzen frechen Kommentar aber zuverlässig. Schlechte Laune und kurzes Schmollen gehören zu ihm, halten nie lange an. Seine Persönlichkeit ist zentral in `lib/klick-personality.ts` beschrieben und kann dort gemeinsam weiterentwickelt werden.
 
 ## Lokal starten
 
