@@ -7,7 +7,7 @@ type OllamaModel = { name: string };
 
 export default function Home() {
   const [messages, setMessages] = useState<Message[]>([
-    { role: "assistant", content: "Hallo! Ich bin Klick. Noch wohne ich in diesem Fenster – aber ich übe schon fürs Herumlaufen." },
+    { role: "assistant", content: "Da bist du ja, bester Freund! Ich bin Klick. Noch wohne ich in diesem Fenster – aber ich übe schon fürs Herumlaufen. Sehr würdevoll natürlich. Meistens." },
   ]);
   const [input, setInput] = useState("");
   const [models, setModels] = useState<OllamaModel[]>([]);

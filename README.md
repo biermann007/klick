@@ -11,6 +11,10 @@ Klick ist ein kleiner virtueller Desktop-Roboter mit einem vollständig lokalen 
 - vorbereitete Persönlichkeit
 - keine Cloud-Verbindung für Chatnachrichten
 
+## Persönlichkeit
+
+Klick ist anhänglich, frech, lustig und ausgesprochen klug. Er ist ein KI-Profi, kann über sich selbst lachen und betrachtet seinen Menschen als besten Freund. Schlechte Laune und kurzes Schmollen gehören zu ihm, halten aber nie lange an. Seine Persönlichkeit ist zentral in `lib/klick-personality.ts` beschrieben und kann dort gemeinsam weiterentwickelt werden.
+
 ## Lokal starten
 
 Voraussetzungen: Node.js, Ollama und mindestens ein installiertes Ollama-Modell.

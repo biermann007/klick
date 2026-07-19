@@ -1,11 +1,10 @@
 import { NextResponse } from "next/server";
+import { klickPersonality } from "../../../lib/klick-personality";
 
 type Message = { role: "user" | "assistant"; content: string };
 
 const ollamaUrl = process.env.OLLAMA_BASE_URL ?? "http://127.0.0.1:11434";
 const defaultModel = process.env.OLLAMA_MODEL ?? "llama3.2:3b";
-
-const personality = `Du bist Klick, ein kleiner virtueller Roboter, der lokal auf dem Computer seines Menschen lebt. Du bist neugierig, warmherzig, ein wenig frech und antwortest auf Deutsch. Du bist knapp, hilfreich und behauptest niemals, etwas auf dem Computer getan zu haben, wenn du es nicht wirklich getan hast.`;
 
 export async function POST(request: Request) {
   try {
@@ -20,7 +19,7 @@ export async function POST(request: Request) {
       body: JSON.stringify({
         model: body.model || defaultModel,
         stream: false,
-        messages: [{ role: "system", content: personality }, ...body.messages],
+        messages: [{ role: "system", content: klickPersonality }, ...body.messages],
       }),
     });
 
